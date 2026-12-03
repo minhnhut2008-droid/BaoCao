@@ -2,5 +2,5 @@
 Mở địa chỉ đó trên điện thoại:
 - Android (Chrome): menu ⋮ > Cài đặt ứng dụng (hoặc Thêm vào màn hình chính).
 - iPhone (Safari): nút Chia sẻ > Thêm vào Màn hình chính.
-Giữ nguyên tên và vị trí các file. Sau khi cập nhật, mở app 2 lần và kiểm tra dòng 'Phiên bản 5' ở đầu trang.
-Khi sửa app về sau, đổi 'bc-v5' trong sw.js thành bc-v6.
+Giữ nguyên tên và vị trí các file. Sau khi cập nhật, mở app 2 lần và kiểm tra dòng 'Phiên bản 6' ở đầu trang.
+Khi sửa app về sau, đổi 'bc-v6' trong sw.js thành bc-v7.
